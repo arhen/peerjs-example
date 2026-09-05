@@ -9,9 +9,9 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "express": "^4.16.4",
+    "express": "^5.2.1",
     "jade": "^1.11.0",
-    "peer": "^0.2.10",
+    "peer": "^1.0.2",
     "pug": "^2.0.3"
   }
 }
